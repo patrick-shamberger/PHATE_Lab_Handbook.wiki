@@ -25,7 +25,11 @@
   </li>
   <li>LAB EQUIPMENT
     <ul>
-      <li>[[Lab Equipment]]</li>
+      <li>[[XRD]]</li>
+      <li>[[Calorimetry]]</li>
+      <li>[[Thermal Transport Measurements]]</li>
+      <li>[[Electrical Properties Measurements]]</li>
+      <li>[[Magnetometry]]</li>
     </ul>
   </li>
 </ul>
