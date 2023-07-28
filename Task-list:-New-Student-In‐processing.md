@@ -1,0 +1,39 @@
+## Safety Training:
+All students are required to complete the following (to access EIC 105, DLH labs):
+1. Laboratory Safety Training (Online) – EHS – Train Traq Course #2114106
+1. Hazard Communication Training (Online) – Train Traq Course #11020
+1. Working Safely with Cryogenics – Train Traq Course #211228
+
+Students who are utilizing space in the DLH main lab additionally need to complete:
+1. General Radiation Safety Training (contact D. Perez for current details)
+1. Shop and Tool Safety – Train Traq Course #2113364
+1. Research Lab, Shop and Chemical Safety – Train Traq Course #1211011 
+ 
+Access for employees:
+* SSO/TrainTraq
+Access for non-employees (external gateway):
+* https://traintraq.tamus.edu/External/ExternalGatewayLogon.aspx
+* contact EHS or HR reps for the current login information
+
+## Building Access/Office Assignments:
+For RDMC/EIC (main campus):
+1. Complete TrainTraq Safety Training (See above)
+1. Complete site-specific training (current POCs for EIC 105: Fatima Jardali, Sourav Chakravarty, Carlos Lago) form: 
+[Work Area Specific Training.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12190634/Work.Area.Specific.Training.pdf)
+
+1. Complete access request form: 
+[MSEN_Office_Lab_Access_Form_2022.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12190640/MSEN_Office_Lab_Access_Form_2022.pdf)
+submit to MSEN Building Access <[msen-access@tamu.edu](mailto:msen-access@tamu.edu)>;
+
+For Houston bldg:
+McCoy, Paul <[pmccoy@tamus.edu](mailto:pmccoy@tamus.edu)>;
+Lewis, Sam <[samlewis@tamus.edu](mailto:samlewis@tamus.edu)>; 
+
+## Electronic access:
+Dr. S adds you to the following:
+1. e-mail to msen-helpdesk@tamu.edu to request adding you to lab/offices permission list
+1. add to Slack channel (communications)
+1. add to google group (Access to google drive)
+1. add to iLab (accounts for MCF, etc.)
+1. add to BioRaft (lab user)
+1. add to github (modify handbook)
