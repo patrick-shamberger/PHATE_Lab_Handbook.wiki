@@ -7,7 +7,7 @@
 ***
 ## Magnetometry
 
-### Quantum Design MPMS SQUID
+### Quantum Design MPMS SQUID (instrument of the MDC<sup>2</sup> center) 
 Measurement of magnetic moments in bulk and small-scale materials. Multiple measurement modes (DC, VSM and AC Susceptibility). Temperature Range: 1.8 – 400 K. Sensitivity: < 1×10-8 emu (⩽2500 Oe) and < 8×10-8 emu (>2500 Oe).
 
 ![IMG_3207-288x300](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/140842552/5811bab5-7c08-4e41-a649-e8c94e73b4b6)
@@ -26,7 +26,7 @@ Description of wiring diagram, validation methodology: [Supplementary-3 omega se
 Methods writeup: [Aryal et al (2022) - J Appl Phys - Thermal conductivity of multilayer polymer-nanocomposite thin films.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12195672/Aryal.et.al.2022.-.J.Appl.Phys.-.Thermal.conductivity.of.multilayer.polymer-nanocomposite.thin.films.pdf)
 
 ### Dynamic Thermal Impedance Analyzer (custom)
-Measurement of thermal impedance in bulk materials (e.g., slabs, foams, and PCMs) under dynamic heating conditions. The noise level of the instrument was 0.01 °C/W. Frequency range: 100 µHz to 50 Hz (with a Keysight B2961A). Voltage range: up to 21 V. Heat flux range: up to 1.55 W/cm<sup>2</sup> (with an Omega Heater KHLVA-101/10). Cold plate temperature range: 10 to 25 °C (with a PolyScience LS51M11A110C). Operating Temperature: up to 150 °C.
+Measurement of thermal impedance in bulk materials (e.g., slabs, foams, and PCMs) under dynamic heating conditions. The noise level of the instrument is 0.01 °C/W. Frequency range: 100 µHz to 50 Hz (with a Keysight B2961A). Voltage range: up to 21 V. Heat flux range: up to 1.55 W/cm<sup>2</sup> (with an Omega Heater KHLVA-101/10). Cold plate temperature range: 10 to 25 °C (with a PolyScience LS51M11A110C). Operating Temperature: up to 150 °C.
 
 ![imageforgithub_dynamic impedance analyzer](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/140842552/8cf59eb5-1078-45ab-8981-4b207ea8c149)
 
