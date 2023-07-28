@@ -1,6 +1,14 @@
 ## Figures
+_Figures are incredibly powerful. Done correctly, a figure can immediately communicate a result or an outcome; done incorrectly, a figure can obscure the meaning of the data or could even improperly convey a different meaning_
 
-
+There are too many nuances to go into in great detail here, so we will just highlight the most important / most common issues.  For more detailed examples/guidelines, see the [google drive](https://drive.google.com/drive/folders/1gsee2Zt7QpfGPW9t7JbSCEDN_lC7GpBg?usp=drive_link).
+1. Use uniform fonts in all figures (generally a san serif font - arial/calibri/segoe UI/myriad).
+1. When the figure is real size (e.g., 3.5" wide for a single column figure, 7" wide for a 2-column figure), axis values should be 10 pt font, axis labels should be 11 pt font, and internal labels should be 10 to 11 pt font.  Generally, do not use <10 pt font.
+1. Use appropriate and consistent color schemes. Use a color palette generator like [coolors.co](https://coolors.co/) to establish a uniform color palette for a paper.  Avoid red/green combos that look equivalent to some eyes. Finally, print a figure in greyscale and make sure you can still differentiate different points.
+1. Avoid unnecessary dazzle or glam.  This is not your 3rd grade trapper keeper.
+1. Never delete / shift / adjust data points or images you don't like.  Reasonable adjustment of contrast and brightness is ok for images to clarify the image, but not if it is used to suppress or artificially augment features of the data.
+1. Images should always include a scale bar.
+1. Whenever possible different sub-figures that use the same axes (e.g., temperature, time, etc.) should cover the same range at the same scale.
 
 ***
 ## Tables
