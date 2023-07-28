@@ -11,7 +11,6 @@ Our group consists of UG Students, Graduate Students (MS/PhD), Early Career Rese
 
 **Challenges:** PIs find themselves managing conflicts at short notice, and handling delicate situations that may impact many people. Busy PIs will regularly receive >100 emails per day and send nearly as many. As a result, short emails are easier to respond to, and terse responses from PIs are more likely to reflect efficiency than criticism. Whilst delays and mistakes can be interpreted as carelessness, they are often simply a consequence of navigating everything that requires attention. Nevertheless, PIs should remain open to feedback that their challenging workload is leading to problems for group members and be open to discussions around improving group management.
 
-
 ## Early Career Researchers (ECRs)
 **Who do we mean?** Postdoctoral researchers and research scientists / research engineers.
 
@@ -37,7 +36,6 @@ students behalf, and often know who to approach when particular issues arise. PI
 
 **Challenges:** Navigating a first major research project is a learning experience. To be successful, students must also develop “soft skills” including effective communication and time management. Unexpected difficulties are part of the research process - learning how to cope with setbacks takes experience, fortitude, and patience. These stressors can be exacerbated by additional factors throughout the degree, including the isolation of leading a research project, difficulty navigating work-life balance, and distance from long-standing support networks.
 
-
 ## Undergraduate (UG) Students
 **Who do we mean?** Anyone actively working toward a B.S. degree, including students enrolled in 5-yr "fast track" program, but who have not yet completed their B.S. degree.
 
@@ -49,10 +47,5 @@ students behalf, and often know who to approach when particular issues arise. PI
 
 **Challenges:** Balancing the expectations of joining a research group, and investing sufficient time so that you are involved in the project and contributing meaningfully while still meeting the expectations of your UG curriculum. The chief goal of all UG students should be working towards completion of their B.S. degree (completing courses, maintaining a strong GPA, learning new concepts and approaches).  At the same time, you have made the decision to invest in exploring research, and this decision should not be taken lightly. The experiences and benefits you get out of research are directly proportional to the time and effort you invest in your project and activities in the lab.
 
-
-Core Staff
-We expect group members to always treat core staff with respect, and to value their
-time and high degree of professional expertise. Core staff are highly trained individuals,
-often with unique expertise not held by members of the WIN Physics Group. When their
-contributions go beyond what would be considered conventional ‘support’, they should
-be recognised appropriately (for example, co-authorship on an upcoming publication).
+## Core Staff
+In an active academic research enterprise, we work alongside research staff (e.g., at MCF, AggieFab, in MSEN dept assets) who are instrumental in achieving our research objectives. We expect group members to always treat core staff with respect, and to value their time and high degree of professional expertise. Core staff are highly trained individuals, often with unique expertise not held by members of the PHATE lab. When their contributions go beyond what would be considered conventional ‘support’, they should be recognized appropriately (for example, co-authorship on an upcoming publication).
