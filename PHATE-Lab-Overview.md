@@ -1,6 +1,3 @@
-
-![image](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/43180356/bb7226bb-ad56-4109-adb9-f65e03044338)
-
 ## Who We Are:
 The PHase Transformation Engineering (PHATE) Lab, under the direction of Dr. Patrick J. Shamberger, aims to address fundamental energy and information technology needs facing our society. We investigate the properties of matter that change state from one form to another, and develop materials design strategies to engineer these materials for high performance devices.  [PHATE Lab Website](https://phate.tamu.edu/)
 
