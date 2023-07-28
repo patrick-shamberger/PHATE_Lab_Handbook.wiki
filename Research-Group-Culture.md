@@ -1,0 +1,11 @@
+## Workplace Conduct
+We aspire to an inclusive work environment, in which all members can thrive and achieve their goals.
+
+**Conduct in group meetings:** The PHATE Group meets weekly throughout the academic year. We expect all group members to attend whenever possible, and have a strict ban on use of devices (laptops and phones) as a matter of respect for presenters. We aim
+for an atmosphere where people feel comfortable asking questions regardless of seniority. Questions should be asked in a respectful and friendly tone, and criticism should always focus on the research rather than the individual.
+
+**Work interactions:** Many of our desks are in “open plan” offices. Be considerate of people around you who may have different needs/preferences, and follow basic open plan etiquette (for example, avoid distracting noises or spilling out into adjacent spaces). Longer and louder discussions should take place in dedicated meeting rooms or a social area. Meetings via online video platforms can be draining and distracting for those around you. We encourage members to balance the benefits of these platforms against the downsides, and appreciate that the needs/preferences of others may differ.
+
+**Inappropriate behavior:** We expect all group members to contribute to a positive atmosphere grounded in mutual respect. We do not tolerate bullying, harassment, or discrimination. If you feel you have been subject to harassment, contact your PI or an appropriate university official (graduate advisor, etc.). If you witness or suspect someone else is being subjected to inappropriate or unwanted behavior, discuss it with them confidentially or raise it with a PI or graduate advisor. For relatively minor cases (e.g. inconsiderate interactions that stop short of bullying), you can speak to the person who is behaving inappropriately if you feel comfortable doing so. Teamwork is critical.  Treat your team members with respect.
+
+**University resources:** [University Statement on Harassment and Discrimination](https://student-rules.tamu.edu/statement/), [Title IX Office](https://titleix.tamu.edu/), [TAMU HR Resources](https://employees.tamu.edu/employee-relations/report.html)
