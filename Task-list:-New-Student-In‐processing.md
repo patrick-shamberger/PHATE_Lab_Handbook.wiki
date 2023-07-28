@@ -9,6 +9,9 @@
   * TrainTraq (electronic training)
   * MyEvive (benefits)
 
+## ID Card:
+https://myaggiecard.tamu.edu/
+
 ## Safety Training:
 All students are required to complete the following (to access EIC 105, DLH labs):
 1. Laboratory Safety Training (Online) – EHS – Train Traq Course #2114106
