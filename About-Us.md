@@ -3,6 +3,7 @@ The PHase Transformation Engineering (PHATE) Lab, under the direction of Dr. Pat
 
 ## External Links:
 ### [PHATE Lab Website](https://phate.tamu.edu/)
+### [PI Google Scholar Page](https://scholar.google.com/citations?user=T5wU3pAAAAAJ&hl=en&oi=ao)
 
 ## What We Do:
 Our research areas focus on:
