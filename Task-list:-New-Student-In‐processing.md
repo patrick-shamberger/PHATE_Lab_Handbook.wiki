@@ -21,10 +21,11 @@ Students who are utilizing space in the DLH main lab additionally need to comple
 1. Research Lab, Shop and Chemical Safety – Train Traq Course #1211011 
  
 Access for employees:
-* SSO/TrainTraq
+  * SSO/TrainTraq
+
 Access for non-employees (external gateway):
-* https://traintraq.tamus.edu/External/ExternalGatewayLogon.aspx
-* contact EHS or HR reps for the current login information
+  * https://traintraq.tamus.edu/External/ExternalGatewayLogon.aspx
+  * contact EHS or HR reps for the current login information
 
 ## Building Access/Office Assignments:
 For RDMC/EIC (main campus):
