@@ -10,6 +10,8 @@ There are too many nuances to go into in great detail here, so we will just high
 1. Images should always include a scale bar.
 1. Whenever possible different sub-figures that use the same axes (e.g., temperature, time, etc.) should cover the same range at the same scale.
 
+![image](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/43180356/28b2beef-e8b3-45fd-8db5-db449e225981)
+
 ***
 ## Tables
 _Tables should be cleanly organized, should include appropriate uncertainty statements, should include an appropriate number of significant figures, should include a table title at the top and any footnotes at the bottom, and should include references for any data that is not yours_
