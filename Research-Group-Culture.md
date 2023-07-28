@@ -1,5 +1,5 @@
 ## Workplace Conduct
-We aspire to an inclusive work environment, in which all members can thrive and achieve their goals.
+_We aspire to an inclusive work environment, in which all members can thrive and achieve their goals._
 
 **Conduct in group meetings:** The PHATE Group meets weekly throughout the academic year. We expect all group members to attend whenever possible, and have a strict ban on use of devices (laptops and phones) as a matter of respect for presenters. We aim
 for an atmosphere where people feel comfortable asking questions regardless of seniority. Questions should be asked in a respectful and friendly tone, and criticism should always focus on the research rather than the individual.
@@ -9,3 +9,14 @@ for an atmosphere where people feel comfortable asking questions regardless of s
 **Inappropriate behavior:** We expect all group members to contribute to a positive atmosphere grounded in mutual respect. We do not tolerate bullying, harassment, or discrimination. If you feel you have been subject to harassment, contact your PI or an appropriate university official (graduate advisor, etc.). If you witness or suspect someone else is being subjected to inappropriate or unwanted behavior, discuss it with them confidentially or raise it with a PI or graduate advisor. For relatively minor cases (e.g. inconsiderate interactions that stop short of bullying), you can speak to the person who is behaving inappropriately if you feel comfortable doing so. Teamwork is critical.  Treat your team members with respect.
 
 **University resources:** [University Statement on Harassment and Discrimination](https://student-rules.tamu.edu/statement/), [Title IX Office](https://titleix.tamu.edu/), [TAMU HR Resources](https://employees.tamu.edu/employee-relations/report.html)
+
+## Work and Wellbeing
+_Looking after your long-term wellbeing is crucial to being able to achieve your full potential._
+
+**Setting expectations:** A key aspect of being happy in your career is having clearly articulated and agreed expectations. However, it is often difficult to predict how long a given task or step will take. Agree on target project timelines, but remain flexible, and be understanding when timelines slip. Communication is key to managing expectations and setting work boundaries. If you feel your workload is impacting your wellbeing, you should discuss it with your PI .
+
+**Working hours:** In general, we do not dictate expected working hours, we identify expectations for research output. You will benefit a lot from working in the lab, but group members are not required to spend their whole working day there. Researchers should find a schedule and approach that works for them, discuss this with their PI , and raise concerns if they are struggling to be productive. You should not feel obliged to reply to emails, slack messages, or other communication platforms outside of your own working hours, and should respect the working hours of your colleagues. I encourage you to identify time periods in which you are most productive at writing and to reserve those times for writing activities.  If you are more productive writing in the library, in a local coffee shop, or in another location, take advantage of that productivity.
+
+**Work-life balance / Time off:** A healthy work-life balance helps to manage the stresses of academic research. This means making time to do things you enjoy, for necessary personal activities, and for family commitments. Beyond adopting daily working hours to sustainable levels, the general expectation for graduate students is to take ~a week of vacation around the holidays, and ~a week over the summer period. Timing for your holidays is generally up to you, but you may need to work around other constraints or deadlines. You are free to adjust timings or combine vacation periods.  Please arrange these timings ahead of time with your PI. International students generally have unique needs (visa requirements, fewer trips for longer periods) which can be accommodated.
+
+**University Resources:** [Living Well at TAMU](https://livingwell.tamu.edu/)
