@@ -8,8 +8,9 @@ To do together (as a team):
 
 ***
 To do individually:
-1. Complete availability poll ahead of time
-1. Revisit previous semester student goals & identify current semester student goals
+1. Complete availability poll ahead of time.
+1. Revisit previous semester student goals & identify current semester student goals.
 1. Update "publications" and "presentations" on google drive.
-1. Complete any necessary training courses
+1. Complete any necessary training courses.
+1. Review your description on group webpage & update as necessary.
 
