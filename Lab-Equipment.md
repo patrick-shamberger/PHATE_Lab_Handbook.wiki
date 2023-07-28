@@ -24,7 +24,6 @@ Methods writeup: [Aryal et al (2022) - J Appl Phys - Thermal conductivity of mul
 ### Dynamic Thermal Impedance Analyzer (custom)
 Measurement of thermal impedance in bulk materials (e.g., slabs, foams, and PCMs) under dynamic heating conditions. The instrument has a noise level of 0.01 °C/W. Frequency range: 100 µHz to 50 Hz (with a Keysight B2961A). Voltage Range: up to 21 V (with a Keysight B2961A). Heat flux range: up to 1.55 W/cm<sup>2</sup> (with an Omega Heater KHLVA-101/10). Cold plate temperature range: 10 to 25 °C (with a PolyScience LS51M11A110C). Operating Temperature: up to 150 °C (with an Omega Heater KHLVA-101/10).
 
-<p align="center">
 ![imageforgithub_dynamic impedance analyzer](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/140842552/8cf59eb5-1078-45ab-8981-4b207ea8c149)
 
 Methods writeup: [Lago, J. C., et al. "Thermal Impedance and Dynamics of Phase Change Materials under Pulse Train Heating." 2023 22nd IEEE Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems (ITherm). IEEE, 2023.]
