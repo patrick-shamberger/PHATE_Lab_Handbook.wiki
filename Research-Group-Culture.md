@@ -20,3 +20,18 @@ _Looking after your long-term wellbeing is crucial to being able to achieve your
 **Work-life balance / Time off:** A healthy work-life balance helps to manage the stresses of academic research. This means making time to do things you enjoy, for necessary personal activities, and for family commitments. Beyond adopting daily working hours to sustainable levels, the general expectation for graduate students is to take ~a week of vacation around the holidays, and ~a week over the summer period. Timing for your holidays is generally up to you, but you may need to work around other constraints or deadlines. You are free to adjust timings or combine vacation periods.  Please arrange these timings ahead of time with your PI. International students generally have unique needs (visa requirements, fewer trips for longer periods) which can be accommodated.
 
 **University Resources:** [Living Well at TAMU](https://livingwell.tamu.edu/)
+
+## Equality
+We are firmly committed to creating an inclusive environment that celebrates the diversity of our group members and promotes equal opportunity. By cultivating a culture of inclusivity and respect, we strive to create a sense of belonging which supports the
+innovative work of our group.
+
+**The Personal & The Professional:** Every group member represents a unique intersection of experiences and identity, and should feel comfortable bringing their whole selves to work. We aim to nurture this by understanding how our differences interact with both our professional and personal lives, and influence our individual aspirations and needs.
+
+## Good Citizenship
+_Our success is largely down to individual members pitching in to help each other._
+
+**Being a good citizen:** As a member of the group, you are strongly encouraged to get involved with some form of lab service. This kind of “good citizenship” ensures the smooth day-to-day running of group activities and ensures that the burden does not fall unfairly on a few individuals.
+
+**What constitutes good citizenship?** Anything that primarily benefits the lab rather than you personally. Examples include teaching, instrument calibration and maintenance, advising colleagues or junior researchers, group admin, reading draft manuscripts or listening to practice presentations. Note, there is no expectation that everyone does all of these activities.
+
+**Finding a balance:** Good citizenship activities can be time consuming. It is important that they do not significantly impact your research progress. We also recognize that not everyone has the capacity to take on additional work. We recommend discussing any potential activities that may take time away from your main research with your PI.
