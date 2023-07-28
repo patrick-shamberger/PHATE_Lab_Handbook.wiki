@@ -28,7 +28,7 @@ Measurement of thermal impedance in bulk materials (e.g., slabs, foams, and PCMs
 
 ![imageforgithub_dynamic impedance analyzer](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/140842552/8cf59eb5-1078-45ab-8981-4b207ea8c149)
 
-Methods writeup: [Lago et al (2023) -  Thermal Impedance and Dynamics of Phase Change Materials under Pulse Train Heating.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12198211/Lago.et.al.2023.-.Thermal.Impedance.and.Dynamics.of.Phase.Change.Materials.under.Pulse.Train.Heating.pdf)
+Methods writeup: [Lago et al (2023) - ITherm - Thermal Impedance and Dynamics of Phase Change Materials under Pulse Train Heating.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12198221/Lago.et.al.2023.-.ITherm.-.Thermal.Impedance.and.Dynamics.of.Phase.Change.Materials.under.Pulse.Train.Heating.pdf)
 
 ***
 ## Electrical Properties Measurements
