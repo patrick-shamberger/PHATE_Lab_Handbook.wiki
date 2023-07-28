@@ -16,7 +16,12 @@ Description of wiring diagram, validation methodology: [Supplementary-3 omega se
 
 Methods writeup: [Aryal et al (2022) - J Appl Phys - Thermal conductivity of multilayer polymer-nanocomposite thin films.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12195672/Aryal.et.al.2022.-.J.Appl.Phys.-.Thermal.conductivity.of.multilayer.polymer-nanocomposite.thin.films.pdf)
 
+### Dynamic Thermal Impedance Analyzer (custom)
+Measurement of thermal impedance in bulk materials (e.g., slabs, foams, and PCMs) under dynamic heating conditions. The instrument has a noise level of 0.01 °C/W<sup>1</sup>. Frequency range: 100 µHz to 50 Hz (with a Keysight B2961A). Voltage Range: 0 to 21 V (with a Keysight B2961A). Heat flux range: 0 to 1.55 W/cm<sup>2</sup> (with an Omega Heater KHLVA-101/10). Cold plate temperature range: 10 to 25 °C (with a PolyScience LS51M11A110C). Operating Temperature: up to 150 °C (with an Omega Heater KHLVA-101/10).
 
+
+
+Methods writeup: [Lago, J. C., et al. "Thermal Impedance and Dynamics of Phase Change Materials under Pulse Train Heating." 2023 22nd IEEE Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems (ITherm). IEEE, 2023.]
 ***
 ## Electrical Properties Measurements
 
