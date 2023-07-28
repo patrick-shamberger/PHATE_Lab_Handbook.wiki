@@ -3,15 +3,15 @@ The PHase Transformation Engineering (PHATE) Lab, under the direction of Dr. Pat
 
 ## What We Do:
 Our research areas focus on:
-*     Phase Transformations,
-*     Phase Change Materials and Composites,
-*     Transient Thermal Systems,
-*     Engineering Education.
+* Phase Transformations,
+* Phase Change Materials and Composites,
+* Transient Thermal Systems,
+* Engineering Education.
 
 These advances are used for:
-*     Energy Storage,
-*     Energy Conversion,
-*     Intelligent Electronic Systems.
+* Energy Storage,
+* Energy Conversion,
+* Intelligent Electronic Systems.
 
 Our research group employs experimental techniques to explore materials structure and properties, and develops theory-driven analytical models and data-enabled materials design strategies to describe and design new materials.  We work in close collaboration with computational scientists, both validating their models and using computational predictions to interpret experimental data.
 
