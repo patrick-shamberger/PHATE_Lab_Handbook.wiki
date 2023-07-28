@@ -23,7 +23,7 @@
       <li>[[Publications: Figures & Tables]]</li>
     </ul>
   </li>
-  <li>Lab Equipment
+  <li>LAB EQUIPMENT
     <ul>
       <li>[[Lab Equipment]]</li>
     </ul>
