@@ -16,3 +16,5 @@ Here is an example from a student which is a good order template to follow:
 
 ***
 Upon receipt of item, you will receive an e-mail that the item has arrived in the packages room (2nd floor RDMC).  Pick up the package as soon as you are able and **make sure to sign the log.**
+
+If this item is a chemical, add it to the chemical inventory for the appropriate lab before you unbox it.
