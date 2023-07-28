@@ -18,5 +18,7 @@ These advances are used for:
 
 Our research group employs experimental techniques to explore materials structure and properties, and develops theory-driven analytical models and data-enabled materials design strategies to describe and design new materials.  We work in close collaboration with computational scientists, both validating their models and using computational predictions to interpret experimental data.
 
+![image](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/43180356/fa98de58-5de0-4e90-84ed-bb19dca73e64)
+
 ## Purpose of this lab handbook:
 The purpose of this lab handbook is to serve as a resource to document the operations and expectations of your lab. This is a living document that will grow and evolve alongside the group.
