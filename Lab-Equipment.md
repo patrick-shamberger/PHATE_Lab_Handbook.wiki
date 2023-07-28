@@ -10,6 +10,8 @@
 ### Quantum Design MPMS SQUID Magnetometer
 Multiple measurement modes (DC, VSM and AC Susceptibility). Temperature Range: 1.8 – 400 K. Sensitivity: < 1×10-8 emu (⩽2500 Oe) and < 8×10-8 emu (>2500 Oe).
 
+![IMG_3207-288x300](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/140842552/5811bab5-7c08-4e41-a649-e8c94e73b4b6)
+
 ***
 ## Thermal Transport Measurements
 ### 3 Omega Measurement System (custom)
