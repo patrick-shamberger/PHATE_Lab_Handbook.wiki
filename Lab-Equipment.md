@@ -12,7 +12,7 @@ Measurement of magnetic moments in bulk and small-scale materials. Multiple meas
 
 ![IMG_3207-288x300](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/140842552/5811bab5-7c08-4e41-a649-e8c94e73b4b6)
 
-Instrument Specs: [SQUID Instrument Information.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12198486/SQUID.Instrument.Information.pdf)
+Data Sheet: [SQUID Instrument Information.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12198486/SQUID.Instrument.Information.pdf)
 
 ***
 ## Thermal Transport Measurements
