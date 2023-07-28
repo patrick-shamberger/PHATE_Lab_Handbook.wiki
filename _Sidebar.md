@@ -23,5 +23,9 @@
       <li>[[Publications: Figures & Tables]]</li>
     </ul>
   </li>
-  [[Lab Equipment]]
+  <li>Lab Equipment
+    <ul>
+      <li>[[Lab Equipment]]</li>
+    </ul>
+  </li>
 </ul>
