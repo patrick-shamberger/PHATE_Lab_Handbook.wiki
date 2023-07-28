@@ -14,7 +14,6 @@
   <li>PROCESSES
     <ul>
       <li>[[Purchasing]]</li>
-      <li>[[Task list: New Student In-processing]]</li>
       <li>[[Task list: New Student In‐processing]]</li>
       <li>[[Task list: Start of Semester]]</li>
     </ul>
