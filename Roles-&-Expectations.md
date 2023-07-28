@@ -11,6 +11,7 @@ Our group consists of UG Students, Graduate Students (MS/PhD), Early Career Rese
 
 **Challenges:** PIs find themselves managing conflicts at short notice, and handling delicate situations that may impact many people. Busy PIs will regularly receive >100 emails per day and send nearly as many. As a result, short emails are easier to respond to, and terse responses from PIs are more likely to reflect efficiency than criticism. Whilst delays and mistakes can be interpreted as carelessness, they are often simply a consequence of navigating everything that requires attention. Nevertheless, PIs should remain open to feedback that their challenging workload is leading to problems for group members and be open to discussions around improving group management.
 
+
 ## Early Career Researchers (ECRs)
 **Who do we mean?** Postdoctoral researchers and research scientists / research engineers.
 
@@ -47,3 +48,11 @@ students behalf, and often know who to approach when particular issues arise. PI
 **Expectations of students:** I do not expect incoming students to have a strong background in research, or to be well-versed in a particular technique - you can learn techniques.  It is challenging if not impossible to learn 1) persistence, 2) independence, and 3) creativity. We expect UG researchers to: 1) be persistent.  You will have experiments that fail.  You will get ugly data, and will (in many cases) need to repeat an experiment or a synthesis.  2) be independent.  Please do not try experiments with hazardous chemicals without speaking to someone first.  But at the same point, group members are not able to hold your hand during your entire time in the lab.  Once you understand a task, work to bring it to a successful completion by figuring out and resolving as many issues along the way as you can.  3) be creative.  If you try a particular approach or measurement 3 or 4 times and keep not getting the result you're looking for - it's time to try a different approach!  Don't give up on experiments after one shot, but at the same time, think through why you're getting an unexpected result, and if there's a better way to complete that measurement.
 
 **Challenges:** Balancing the expectations of joining a research group, and investing sufficient time so that you are involved in the project and contributing meaningfully while still meeting the expectations of your UG curriculum. The chief goal of all UG students should be working towards completion of their B.S. degree (completing courses, maintaining a strong GPA, learning new concepts and approaches).  At the same time, you have made the decision to invest in exploring research, and this decision should not be taken lightly. The experiences and benefits you get out of research are directly proportional to the time and effort you invest in your project and activities in the lab.
+
+
+Core Staff
+We expect group members to always treat core staff with respect, and to value their
+time and high degree of professional expertise. Core staff are highly trained individuals,
+often with unique expertise not held by members of the WIN Physics Group. When their
+contributions go beyond what would be considered conventional ‘support’, they should
+be recognised appropriately (for example, co-authorship on an upcoming publication).
