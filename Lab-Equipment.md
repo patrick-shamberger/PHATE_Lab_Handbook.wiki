@@ -14,6 +14,7 @@ Measurement of magnetic moments in bulk and small-scale materials. Multiple meas
 
 Data Sheet: [SQUID Instrument Information.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12198486/SQUID.Instrument.Information.pdf)
 
+
 ***
 ## Thermal Transport Measurements
 ### 3 Omega Measurement System (custom)
