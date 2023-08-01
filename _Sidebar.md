@@ -21,6 +21,7 @@
   <li>PUBLICATIONS
     <ul>
       <li>[[Publications: Figures & Tables]]</li>
+      <li>[[Publications: Acknowledgements]]</li>
     </ul>
   </li>
   <li>LAB EQUIPMENT
