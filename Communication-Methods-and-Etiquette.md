@@ -1,13 +1,13 @@
 ## The communication mix (emails, slack, and texts):
 Emails:
-1. Primarily gets used to communicate with colleagues, faculty, and staff outside of the group.
-2. Best for making a calendar invite.
-3. Are always proper, not casual.
+* Primarily gets used to communicate with colleagues, faculty, and staff outside of the group.
+* Best for making a calendar invite.
+* Are always proper, not casual.
 
 Slack:
-1. The primary form of communication within the group.
-2. There are various channels with differing focuses (general, grad, social, and random).
-3. For specific topics, there are sub-group channels and direct messages to lab members.
+* The primary form of communication within the group.
+* There are various channels with differing focuses (general, grad, social, and random).
+* For specific topics, there are sub-group channels and direct messages to lab members.
 
 Text Messages:
 1. These are used for urgent matters like lab safety issues, equipment scheduling, or pending deadlines.
