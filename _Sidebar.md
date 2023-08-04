@@ -17,7 +17,7 @@
       <li>[[Task list: New Student In‐processing]]</li>
       <li>[[Task list: Start of Semester]]</li>
       <li>[[Communication Methods and Etiquette]]</li>
-### <li>[[Purchasing]]</li>
+<li>[[Fellowship Opportunities / Applications]]</li>
     </ul>
   </li>
   <li>PUBLICATIONS
