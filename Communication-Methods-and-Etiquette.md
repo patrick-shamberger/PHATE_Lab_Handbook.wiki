@@ -10,7 +10,7 @@ Slack:
 * For specific topics, there are sub-group channels and direct messages to lab members.
 
 Text Messages:
-1. These are used for urgent matters like lab safety issues, equipment scheduling, or pending deadlines.
+* These are used for urgent matters like lab safety issues, equipment scheduling, or pending deadlines.
 
 ## Writing good emails/slacks/texts:
 Writing emails with the right tone is essential for effective communication. The tone you use should match the purpose of the email and the relationship you have with the recipient. Here are some tips on how to write emails with the right tone:
