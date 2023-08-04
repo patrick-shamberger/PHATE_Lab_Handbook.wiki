@@ -30,4 +30,4 @@ Writing emails with the right tone is essential for effective communication. The
 Remember that context matters, and there's no one-size-fits-all approach to email tone. Take the time to consider your relationship with the recipient and the purpose of the email to strike the right tone for each situation.
 
 ## Additional reading:
-HBR Article: [How to Make Sure Your Emails Give the Right Impression](https://hbr.org/2017/02/how-to-make-sure-your-emails-give-the-right-impression)
+1. HBR Article: [How to Make Sure Your Emails Give the Right Impression](https://hbr.org/2017/02/how-to-make-sure-your-emails-give-the-right-impression)
