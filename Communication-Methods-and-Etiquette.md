@@ -28,3 +28,6 @@ Writing emails with the right tone is essential for effective communication. The
 11. End on a positive note: Conclude your email with a friendly closing, such as "Best regards," "Thank you," or "Sincerely." It leaves a good final impression.
 
 Remember that context matters, and there's no one-size-fits-all approach to email tone. Take the time to consider your relationship with the recipient and the purpose of the email to strike the right tone for each situation.
+
+## Additional reading:
+HBR Article: [How to Make Sure Your Emails Give the Right Impression](https://hbr.org/2017/02/how-to-make-sure-your-emails-give-the-right-impression)
