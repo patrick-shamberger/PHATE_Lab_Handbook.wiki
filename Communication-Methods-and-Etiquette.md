@@ -12,7 +12,7 @@ Slack:
 Text Messages:
 * These are used for urgent matters like lab safety issues, equipment scheduling, or pending deadlines.
 
-## Writing good emails/slacks/texts:
+## Writing good emails/slacks/texts ([ChatGPT](https://openai.com/blog/chatgpt)):
 Writing emails with the right tone is essential for effective communication. The tone you use should match the purpose of the email and the relationship you have with the recipient. Here are some tips on how to write emails with the right tone:
 
 1. Identify your audience: Consider who will be reading the email and what their expectations are. The tone you use with a colleague or a friend may differ from the tone used with a client or supervisor.
