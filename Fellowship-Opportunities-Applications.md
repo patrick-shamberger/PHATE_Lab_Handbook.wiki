@@ -1,0 +1,1 @@
+Our incoming group members generally apply to two common fellowships: The [DOD NDSEG](https://ndseg.sysplus.com/) or the NSF GRFP[NSF GRFP](https://nsfgrfp.org/applicants/)
