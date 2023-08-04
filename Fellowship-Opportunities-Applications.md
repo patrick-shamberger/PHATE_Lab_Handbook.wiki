@@ -10,3 +10,5 @@ For example (NSF GRFP): If the deadline is October 27th, consider starting a mon
 * week 4: review all materials
 
 Throughout writing the proposal ask senior labmates for editing help. This will ensure that you have a more developed proposal by the time Dr. Shamberger can edit it. Once it has gone through a few edits from the lab then consider having Dr. Shamberger revise it. 
+
+For some guidance also consider asking Dr. Shamberger for application examples from previous statements. 
