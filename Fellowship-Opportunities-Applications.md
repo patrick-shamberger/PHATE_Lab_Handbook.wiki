@@ -1,1 +1,3 @@
-Our incoming group members generally apply to two common fellowships: The [DOD NDSEG](https://ndseg.sysplus.com/) or the NSF GRFP[NSF GRFP](https://nsfgrfp.org/applicants/)
+Our incoming group members generally apply to two common fellowships: The [DOD NDSEG](https://ndseg.sysplus.com/) or the[NSF GRFP](https://nsfgrfp.org/applicants/). Typically Dr. Shamberger will advise if any other fellowship is a better fit (i.e [NASA fellowship](https://www.nasa.gov/directorates/spacetech/strg/nstgro)). 
+
+When applying it is important to first consider the type of research expected from the fellowship. NSF GRFP is known for fundamental science research whereas DOD and NASA will expect research that aligns with their interest (applied). 
