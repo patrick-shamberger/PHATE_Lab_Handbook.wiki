@@ -33,7 +33,6 @@
       <li>[[Thermal Transport Measurements]]</li>
       <li>[[Electrical Properties Measurements]]</li>
       <li>[[Magnetometry]]</li>
-      <li>[[Laser Flash - LFA 427]]</li>
     </ul>
   </li>
 </ul>
