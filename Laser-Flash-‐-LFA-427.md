@@ -10,5 +10,3 @@ From the [Netzsch Website](https://analyzing-testing.netzsch.com/en-US/products/
 * Varaible laser power and width
 
 ![LFA Labeled](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/141662779/e0dd5ed8-9234-4063-ba83-8b664ad3b579)
-
-[Netzsch Website - LFA 427 ](https://analyzing-testing.netzsch.com/en-US/products/thermal-diffusivity-and-conductivity/lfa-427)
