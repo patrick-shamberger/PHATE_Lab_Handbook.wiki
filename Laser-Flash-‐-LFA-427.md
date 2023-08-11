@@ -1,4 +1,6 @@
-The Netzsch Laser Flash Appartus (LFA) 427 is used to measure the thermal diffusivity and contact resistance of solid and liquid materials through use of the laser flash method. The measured thermal diffusivity with the specific heat and density of the tested material are used to calculate the thermal conductivity. 
+## Netzsch Laser Flash Analyzer (LFA 427)
+
+The Netzsch LFA 427 is used to measure the thermal diffusivity and contact resistance of solid and liquid materials through use of the laser flash method. The measured thermal diffusivity with the specific heat and density of the tested material are used to calculate the thermal conductivity. 
 
 From the [Netzsch Website](https://analyzing-testing.netzsch.com/en-US/products/thermal-diffusivity-and-conductivity/lfa-427): 
 * Temperature range: -120°C to 2800°C
