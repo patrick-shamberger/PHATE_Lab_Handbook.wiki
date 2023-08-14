@@ -11,7 +11,7 @@ From the [Netzsch Website](https://analyzing-testing.netzsch.com/en-US/products/
 * Measuring Range: Thermal diffusivity: 0.01 mm2/s to 1000 mm2/s, Thermal conductivity: 0.1 W/mK to 2000 W/mK
 * Variable laser power and width
 
-
+![LFA Labeled](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/141662779/e0dd5ed8-9234-4063-ba83-8b664ad3b579)
 
 ## 3 Omega Measurement System (custom)
 Measurement of bulk materials and thin films/coatings.  The relative accuracy of the measurement was within 8.5% over the range of k values from 1.01 to 156 W m−1 K−1 (determined by comparison with reference materials).  Temperature range: -196 to 350 C (with Linkam THMS 350EV-4 Thermal Vacuum Stage).
