@@ -18,6 +18,7 @@
       <li>[[Task list: Start of Semester]]</li>
       <li>[[Communication Methods and Etiquette]]</li>
       <li>[[Fellowship Opportunities Applications]]</li>
+      <li>[[Annual Reviews]]</li>
     </ul>
   </li>
   <li>PUBLICATIONS
