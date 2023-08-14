@@ -1,3 +1,18 @@
+## Netzsch Laser Flash Analyzer (LFA 427)
+
+The Netzsch LFA 427 is used to measure the thermal diffusivity and contact resistance of solid and liquid materials through use of the laser flash method. The measured thermal diffusivity with the specific heat and density of the tested material are used to calculate the thermal conductivity. 
+
+From the [Netzsch Website](https://analyzing-testing.netzsch.com/en-US/products/thermal-diffusivity-and-conductivity/lfa-427): 
+* Temperature range: room temp to 1575 °C (SiC furnace)
+* Atmospheres:  vacuum, inert (N2, He), oxidizing, reducing
+* Sample Type: Ceramic, Glass, Metals, Melts / Liquids, Powders, Fibers and Multi-Layer Materials
+* Sample Size: 10x10 mm square or 12.7 mm diam. circle, 0.1 mm to 6 mm thickness
+* Sample Holders: graphite, ...
+* Measuring Range: Thermal diffusivity: 0.01 mm2/s to 1000 mm2/s, Thermal conductivity: 0.1 W/mK to 2000 W/mK
+* Variable laser power and width
+
+
+
 ## 3 Omega Measurement System (custom)
 Measurement of bulk materials and thin films/coatings.  The relative accuracy of the measurement was within 8.5% over the range of k values from 1.01 to 156 W m−1 K−1 (determined by comparison with reference materials).  Temperature range: -196 to 350 C (with Linkam THMS 350EV-4 Thermal Vacuum Stage).
 
