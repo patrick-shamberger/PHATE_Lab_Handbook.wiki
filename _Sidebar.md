@@ -20,6 +20,7 @@
       <li>[[Fellowship Opportunities Applications]]</li>
       <li>[[IT Resources & Facilities]]</li>
       <li>[[Annual Reviews]]</li>
+      <li>[[Event and Space Management]]</li>
     </ul>
   </li>
   <li>PUBLICATIONS
