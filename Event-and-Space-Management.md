@@ -3,6 +3,8 @@
 •	Decide on a virtual meeting platform that suits your needs. The most popular options are Zoom and Microsoft Teams. 
 •	Choose a suitable time for the meeting, considering the availability of participants. Keep in mind time zones if participants are in different regions.
 •	Draft an email with the meeting's purpose, proposed date, time, and duration. There are several platforms available that can help you schedule meetings and polls to find suitable times for participants. Here are a few popular options: [Doodle](https://doodle.com/en/product/polls/), [Microsoft Outlook](https://support.microsoft.com/en-au/office/create-a-poll-in-outlook-46893563-ab12-4bd0-aff7-26f5a488fea0), [Zoom Scheduler](https://explore.zoom.us/en/products/appointment-scheduler/), and [When2meet.](https://www.when2meet.com/)
+***
+
 •	Once the meeting is scheduled, send out invitations to participants. This can be done through email or by sharing the meeting link.
 
 **2.	Calendar invite**
