@@ -7,7 +7,8 @@ From the [Netzsch Website](https://analyzing-testing.netzsch.com/en-US/products/
 * Atmospheres:  vacuum, inert (N2, He), oxidizing, reducing
 * Sample Type: Ceramic, Glass, Metals, Melts / Liquids, Powders, Fibers and Multi-Layer Materials
 * Sample Size: 10x10 mm square or 12.7 mm diam. circle, 0.1 mm to 6 mm thickness
-* Sample Holders: graphite, ...
+* Sample Holders/Centering Cones: Al2O3/SSiC 12.7 mm diam. circle, Al2O3/SSiC 10x10 mm square, Al99.9 w/ lid 12.7 mm diam. circle (for waxes), stainless steel set for in-plane measuerments for highly conductive materials 20 - 25.4 mm diam. circle 1mm max. thickness
+* Caps: Graphite, SSiC
 * Measuring Range: Thermal diffusivity: 0.01 mm2/s to 1000 mm2/s, Thermal conductivity: 0.1 W/mK to 2000 W/mK
 * Variable laser power and width
 
