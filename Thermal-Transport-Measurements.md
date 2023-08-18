@@ -4,7 +4,7 @@ The Netzsch LFA 427 is used to measure the thermal diffusivity and contact resis
 
 From the [Netzsch Website](https://analyzing-testing.netzsch.com/en-US/products/thermal-diffusivity-and-conductivity/lfa-427): 
 * Temperature range: room temp to 1575 °C (SiC furnace)
-* Atmospheres:  vacuum, inert (N2, He), oxidizing, reducing
+* Atmospheres:  vacuum, inert (N2, He, Ar), oxidizing, reducing
 * Sample Type: Ceramic, Glass, Metals, Melts / Liquids, Powders, Fibers and Multi-Layer Materials
 * Sample Size: 10x10 mm square or 12.7 mm diam. circle, 0.1 mm to 6 mm thickness
 * Sample Holders/Centering Cones: Al2O3 12.7 mm diam. circle, Al2O3 10x10 mm square, Al99.9 w/ lid 12.7 mm diam. circle (for waxes), stainless steel set for in-plane measuerments for highly conductive materials 20 - 25.4 mm diam. circle 1mm max. thickness
