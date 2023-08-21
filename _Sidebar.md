@@ -36,6 +36,7 @@
       <li>[[Thermal Transport Measurements]]</li>
       <li>[[Electrical Properties Measurements]]</li>
       <li>[[Magnetometry]]</li>
+      <li>[[Temperature Stages]]</li>
     </ul>
   </li>
 </ul>
