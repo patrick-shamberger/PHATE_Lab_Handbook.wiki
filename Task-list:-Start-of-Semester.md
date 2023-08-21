@@ -18,4 +18,5 @@ To do individually:
 
 ***
 For Dr. S:
-Here is the FARF link: https://it-lf-ecmf2.ads.tamu.edu/Forms/FundingActionRequestForm
+Funding for continuing students: https://it-lf-ecmf2.ads.tamu.edu/Forms/FundingActionRequestForm
+Funding for new hires: https://it-lf-ecmf2.ads.tamu.edu/Forms/FundingActionRequestForm_ForNewHire
