@@ -16,3 +16,6 @@ To do individually:
 1. Complete any necessary training courses.
 1. Review your description on group webpage & update as necessary.
 
+***
+For Dr. S:
+Here is the FARF link: https://it-lf-ecmf2.ads.tamu.edu/Forms/FundingActionRequestForm
