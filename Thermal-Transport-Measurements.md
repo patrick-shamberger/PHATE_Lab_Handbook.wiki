@@ -34,3 +34,14 @@ Measurement of thermal impedance in bulk materials (e.g., slabs, foams, and PCMs
 </p>
 
 Methods writeup: [Lago et al (2023) - ITherm - Thermal Impedance and Dynamics of Phase Change Materials under Pulse Train Heating.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12198221/Lago.et.al.2023.-.ITherm.-.Thermal.Impedance.and.Dynamics.of.Phase.Change.Materials.under.Pulse.Train.Heating.pdf)
+
+## Temperature Stages
+
+We use a variety of temperature stages for microscopy and electrical characterization.  These include:
+**Linkam LTS 120**  Sample temperature can be controlled from 0.1°C to 30°C/min in the range of -25°C to 120°C. Thermoelectric stage with pumped chilled water.  Transmission window and large window for reflection mode.  40mm x 40mm element to control the temperature of your sample.  Gas ports for vacuum or inert environment.  Currently used with the Olympus optical microscope in DLH.
+![image](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/43180356/0bddc61c-4022-4cbd-bbcf-b3c2f952ca76)
+
+**Linkam PE 120**  Sample temperature can be controlled from 0.1°C to 30°C/min in the range of -20°C to 120°C. Open stage. Thermoelectric stage with pumped chilled water.  Transmission window.  Currently used with the electrical probe station in RDMC.
+![image](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/43180356/118bbdd6-548e-4a78-956c-ad1b305fd752)
+
+**Linkam PE 120**  Sample temperature can be controlled from 0.1°C to 30°C/min in the range of -20°C to 120°C. 
