@@ -5,8 +5,8 @@ Sub-group meetings are an important part of maintaining clear communication with
 * Sub-group meetings are biweekly and scheduled at the beginning of each term (Spring, Summer, Fall).
 * Sub-group meetings include all participants in your project, gradute and undergradute (if available) students.
 * Plan for meetings to be in-person unless otherwise specified. 
-* Sub-group meetings with one to three members will take place in Dr. Shamberger's office (RDMC ###).
-* Sub-group meetings with more than three members will need to reserve a conference room. On floor 2 of RDMC there are four conference rooms, 201F, 208 (large room), 229, & 241.
+* Sub-group meetings with one to three members will take place in Dr. Shamberger's office (RDMC 227).
+* Sub-group meetings with more than three members will need to reserve a conference room. On floor 2 of RDMC there are four conference rooms, RDMC 201F, 208 (large room), 229, & 241.
 
 ## Meeting Preparation:
 ***
