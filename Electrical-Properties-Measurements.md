@@ -14,7 +14,7 @@
 * 2400 SCPI-compatible programming mode
 * Front panel USB memory port for storing data, programming, instrument configurations, and to upgrade the unit
 
-![IMG_7507](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/141451508/7368f0d4-b425-4a6b-9ad8-7505dd7b2d38)
+![image](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/141451508/6e7a7c0c-66a4-4fba-8c24-ba7120d0c753)
 ![image](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/141451508/aeda2eb7-82d5-4c16-be76-ccdfefc3dc9c)
 
 
