@@ -18,4 +18,4 @@
 ![image](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/141451508/aeda2eb7-82d5-4c16-be76-ccdfefc3dc9c)
 
 
-Datasheet: [[2450 Source Measure Unit (SMU) Instrument Datasheet]]
+Datasheet:(https://assets.testequity.com/te1/Documents/pdf/keithley/Keithley-2450-Datasheet.pdf)
