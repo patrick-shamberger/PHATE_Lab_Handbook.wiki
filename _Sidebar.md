@@ -19,6 +19,7 @@
       <li>[[Communication Methods and Etiquette]]</li>
       <li>[[Mentoring]]</li>
       <li>[[Fellowship Opportunities Applications]]</li>
+      <li>[[Transitioning to Graduate School]]</li>
       <li>[[IT Resources & Facilities]]</li>
       <li>[[Annual Reviews]]</li>
       <li>[[Event and Space Management]]</li>
