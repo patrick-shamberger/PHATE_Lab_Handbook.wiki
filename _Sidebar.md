@@ -17,6 +17,7 @@
       <li>[[Task list: New Student In‐processing]]</li>
       <li>[[Task list: Start of Semester]]</li>
       <li>[[Communication Methods and Etiquette]]</li>
+      <li>[[Mentoring]]</li>
       <li>[[Fellowship Opportunities Applications]]</li>
       <li>[[IT Resources & Facilities]]</li>
       <li>[[Annual Reviews]]</li>
