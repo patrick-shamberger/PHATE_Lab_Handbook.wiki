@@ -78,7 +78,7 @@ This equipment is owned by Shamberger lab but is at the shared facility, i.e., i
 
 To get trained on using theis equipment please contact : Dr. Anup Bandyopadhyay. Additionally, the primary user may be tasked with calibrating the equipment.
 
-### Please see papers listed below for examples ofSDT writeups:
+### Please see papers listed below for examples of SDT writeups:
 
 Overcoming Thermal Energy Storage Density Limits by Liquid Water Recharge in Zeolite-Polymer Composites
 
