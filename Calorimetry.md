@@ -63,6 +63,7 @@ csomodi@tamu.edu
 
 The TA Q600 combines the capabilities of DSC and TGA, i.e, can give heat flow change and mass flow change as function of temperature and time.
 
+![](‪C:\Users\sourav93\Downloads\sdt_q600.PNG)
 ### Specification from Catalogue:
 
 * Sample Capacity 200 mg (350 mg including sample holder)
