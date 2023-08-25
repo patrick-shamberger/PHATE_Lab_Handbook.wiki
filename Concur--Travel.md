@@ -1,4 +1,4 @@
-1. Conference Travel
+# 1. Conference Travel
 
 • Conference travel is a privilege, wherein we represent the ourselves,the group, and the University. The expectation is group memebers attend the interested talks, interact with researchers from other groups and learn. It's not a holiday!however, more often than not there will be time to enjoy the loaction.
 
@@ -8,9 +8,9 @@
 
 • After getting acceptance from the conference, its time to get travel documents ready.
 
-2. Travel to conference
+# 2. Travel to conference
 
-Domeestic Travel
+## Domestic Travel
 • First time, travellers are to request their travel cards from msen-business office. This card will remain with you for your duration of stay with the group.
 
 • Book your tickets and hotels early, the prices go up fast as when conference date appreaches.
@@ -21,7 +21,7 @@ Domeestic Travel
 
 • Submit, the report with in 30 days of your return from the conference.
 
-International Travel
+## International Travel
 • International travels have the same requirement as domestic, however, the approval takes longer. So plan ahead.
 
 • Please be cognizant of your visa requirements.
