@@ -22,3 +22,6 @@ The transition to graduate school is different for everyone. Some people come in
 * Maintain regular contact/meetings with TA's
 * Read the material provided for the courses
 ## Asking For Help
+Do not be afraid to ask for help from your fellow students, including senior graduate students. In both cases they are either going through or have gone through similar experiences. And don't be afraid to ask your PI for assistance too! Their job is to make sure you're on track, and their goal should be to make sure your journey to an advanced degree is successful and meaningful. Lastly, remember this important concept: No one will have everything figured out during their journey to an advanced degree. There will be times you cannot answer things, times where you may feel lost, times where you may feel frustrated. This is all just part of the journey. If you already knew the answers to everything, you would not be completing an advanced degree in the first place!
+
+**_"A smooth sea never made a skilled sailor"_** - President Franklin D. Roosevelt
