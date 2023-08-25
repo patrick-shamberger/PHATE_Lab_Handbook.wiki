@@ -42,8 +42,11 @@ Many more capabilities exist for this calorimeter, such as mixing and pressure-d
 
 ### Using the Setaram system
 To schedule a sample run, please contact: 
+
 Chase Somodi
+
 (216)-533-9942
+
 csomodi@tamu.edu
 
 [Write Up To Be Included Later]
