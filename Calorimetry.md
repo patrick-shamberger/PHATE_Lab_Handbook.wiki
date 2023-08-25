@@ -62,21 +62,23 @@ csomodi@tamu.edu
 
 The TA Q600 combines the capabilities of DSC and TGA, i.e, can give heat flow change and mass flow change as function of temperature and time.
 
-### Specification from Catalogue
-*Sample Capacity 200 mg (350 mg including sample holder)
-*Balance Sensitivity 0.1 μg
-*Temperature Range Ambient to 1500 ˚C
-*Heating Rate – Ambient to 1000 ˚C 0.1 to 100 ˚C/min
-*Heating Rate – Ambient to 1500 ˚C 0.1 to 25 ˚C/min
-*Furnace Cooling Forced Air (1500 to 50 ˚C in < 30 min, 1000 ˚C in 50 ˚C in < 20 min)
-*DTA Sensitivity 0.001 ˚C
-*Calorimetric Accuracy/Precision ± 2% (based on metal standards)
+### Specification from Catalogue:
 
-### This equipment is owned by Shamberger lab but is at the shared facility, i.e., is used by other groups on campus so please check the shared calendar to schedule equipment time.
+* Sample Capacity 200 mg (350 mg including sample holder)
+* Balance Sensitivity 0.1 μg
+* Temperature Range Ambient to 1500 ˚C
+* Heating Rate – Ambient to 1000 ˚C 0.1 to 100 ˚C/min
+* Heating Rate – Ambient to 1500 ˚C 0.1 to 25 ˚C/min
+* Furnace Cooling Forced Air (1500 to 50 ˚C in < 30 min, 1000 ˚C in 50 ˚C in < 20 min)
+* DTA Sensitivity 0.001 ˚C
+* Calorimetric Accuracy/Precision ± 2% (based on metal standards)
 
-###  To get trained on using theis equipment please contact : Dr. Anup Bandyopadhyay. Additionally, the primary user may be tasked with calibrating the equipment.
+ ## This equipment is owned by Shamberger lab but is at the shared facility, i.e., is used by other groups on campus so please check the shared calendar to schedule equipment time.
 
-### Please see papers listed below for examples of SDT writeups:
+ ## To get trained on using theis equipment please contact : Dr. Anup Bandyopadhyay. Additionally, the primary user may be tasked with calibrating the equipment.
+
+
+## Please see papers listed below for examples of SDT writeups:
 
 Overcoming Thermal Energy Storage Density Limits by Liquid Water Recharge in Zeolite-Polymer Composites
 
