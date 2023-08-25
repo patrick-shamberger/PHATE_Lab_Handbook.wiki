@@ -74,6 +74,7 @@ The TA Q600 combines the capabilities of DSC and TGA, i.e, can give heat flow ch
 * Furnace Cooling Forced Air (1500 to 50 ˚C in < 30 min, 1000 ˚C in 50 ˚C in < 20 min)
 * DTA Sensitivity 0.001 ˚C
 * Calorimetric Accuracy/Precision ± 2% (based on metal standards)
+### * If you are using above 500°C please use ceramic pans.
 
 This equipment is owned by Shamberger lab but is at the shared facility, i.e., is used by other groups on campus so please check the shared calendar to schedule equipment time.
 
