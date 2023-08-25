@@ -22,3 +22,15 @@ S. Ahmed, A. Hoe, F. Alamo, N. Turner, and P. J. Shamberger, "Experimental deter
 
 ***
 ## Setaram Microcalvet
+The Setaram Microcalvet is a microcalorimeter capable of measuring many different thermophysical properties of a wide variety of materials. As opposed to our Q2000, the Microcalvet can operate at extremely slow rates with very sensitive and accurate heat flow detection. Our lab utilizes this system for the following a wide variety of materials and a wide variety of applications. 
+### Microcalvet Capabilities
+* Thermophysical property determination
+> This includes: Latent heats, Onset temperatures, and heat capacities 
+* Investigation of kinetically limited processes 
+> The slow rates this microcalorimeter is capable of achieving allow for direct investigation of a multitude of kinetically limited processes. 
+### Microcalvet Specifications
+
+* Temperature range: -45 to 120 °C 
+* Scanning Rates: 0.001 to 5 °C/min 
+* Sample Sizes: 3-10 mg preferred, can measure up to 50 mg 
+
