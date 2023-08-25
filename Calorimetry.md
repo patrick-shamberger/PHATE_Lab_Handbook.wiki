@@ -4,19 +4,21 @@
 
 The TA Q2000 Differential Scanning Calorimeter is used for a wide variety of materials and applications. It measures the heat flow associated with changes in phase (phase transitions) as a function of time and temperature. 
 
+### System Specifications
 * Autosampler
 * Liquid nitrogen cooling system
 * Controlled environment (Nitrogen gas)
+* Ambient pressure
 * Temperature range: -170°C to 725°C
 * Scanning rates: 0.1 to 40°C/min
-* Ambient pressure
+
 
 * Sample types: liquids, metals, powders
 * Sample size: 50 mg or less, 5-15 mg preferred
 * Sample holder: DSC pans/lids (aluminum, hermetic, non-hermetic, etc.)
 
 
-Please see papers listed below for examples of DSC writeups:
+### Please see papers listed below for examples of DSC writeups:
 
 S. Chakravarty, D. J. Sharar, and P. J. Shamberger, "Heterogeneous nucleation of gallium with lattice-matched cubic carbide and nitride phases," Journal of Applied Physics, vol. 130, no. 12, 2021, doi: 10.1063/5.0060207.
 
