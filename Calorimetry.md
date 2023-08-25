@@ -74,12 +74,11 @@ The TA Q600 combines the capabilities of DSC and TGA, i.e, can give heat flow ch
 * DTA Sensitivity 0.001 ˚C
 * Calorimetric Accuracy/Precision ± 2% (based on metal standards)
 
- This equipment is owned by Shamberger lab but is at the shared facility, i.e., is used by other groups on campus so please check the shared calendar to schedule equipment time.
+This equipment is owned by Shamberger lab but is at the shared facility, i.e., is used by other groups on campus so please check the shared calendar to schedule equipment time.
 
- To get trained on using theis equipment please contact : Dr. Anup Bandyopadhyay. Additionally, the primary user may be tasked with calibrating the equipment.
+To get trained on using theis equipment please contact : Dr. Anup Bandyopadhyay. Additionally, the primary user may be tasked with calibrating the equipment.
 
-
- Please see papers listed below for examples of SDT writeups:
+### Please see papers listed below for examples ofSDT writeups:
 
 Overcoming Thermal Energy Storage Density Limits by Liquid Water Recharge in Zeolite-Polymer Composites
 
