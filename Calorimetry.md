@@ -1,6 +1,5 @@
 ## TA Instruments Q2000
 
-{image to be added}
 
 The TA Q2000 Differential Scanning Calorimeter is used for a wide variety of materials and applications. It measures the heat flow associated with changes in phase (phase transitions) as a function of time and temperature. 
 
