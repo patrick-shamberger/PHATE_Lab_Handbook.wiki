@@ -40,8 +40,9 @@ Many more capabilities exist for this calorimeter, such as mixing and pressure-d
 * Scanning Rates: 0.001 to 5 °C/min 
 * Sample Sizes: 3-10 mg preferred, can measure up to 50 mg 
 
-### Using the Setaram system
-To schedule a sample run, please contact: 
+### Using the Setaram System
+
+To schedule a sample run or inquire about using the system, please contact: 
 
 Chase Somodi
 
