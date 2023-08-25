@@ -9,7 +9,7 @@
 •      After getting acceptance from the conference, its time to get travel documents ready.
 
 **2.	Travel to conference**
-##	Domeestic Travel
+##	Domestic Travel
 
 •	First time, travellers are to request their travel cards from msen-business office. This card will remain with you for your duration of stay with the group.
 
