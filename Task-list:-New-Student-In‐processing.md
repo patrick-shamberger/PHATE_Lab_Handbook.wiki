@@ -33,8 +33,10 @@ Access for non-employees (external gateway):
 ## Building Access/Office Assignments:
 For RDMC/EIC (main campus):
 1. Complete TrainTraq Safety Training (See above)
+[Hazard-Communication-Training-Record_2023.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12717274/Hazard-Communication-Training-Record_2023.pdf)
+
 1. Complete site-specific training (current POCs for EIC 105: Fatima Jardali, Sourav Chakravarty, Carlos Lago) form: 
-[Work Area Specific Training.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12190634/Work.Area.Specific.Training.pdf)
+)
 
 1. Complete access request form: 
 [MSEN_Office_Lab_Access_Form_2023.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12384127/MSEN_Office_Lab_Access_Form_2023.pdf)
