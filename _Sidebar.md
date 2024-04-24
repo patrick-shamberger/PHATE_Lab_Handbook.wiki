@@ -24,7 +24,6 @@
       <li>[[Annual Reviews]]</li>
       <li>[[Event and Space Management]]</li>
       <li>[[Concur- Travel]]</li>
-
     </ul>
   </li>
   <li>PUBLICATIONS
