@@ -5,6 +5,7 @@ To do together (as a team):
 1. Scheduling full group student presentations for semester
 1. Review Instrument users/’owners’
 1. Make sure building access is setup for all students/users
+1. Lab Clean-up (EHS waste update, update chemical inventory)
 
 ***
 To do individually:
@@ -12,11 +13,11 @@ To do individually:
 1. Revisit previous semester student goals & identify current semester student goals.
 1. Update "publications" and "presentations" on google drive.
 1. Update your CV / Google Scholar / ORCID.
-1. Backup data / writing on google drive.
+1. Backup data / writing on google drive (best to do regularly)!
 1. Complete any necessary training courses.
 1. Review your description on group webpage & update as necessary.
 
 ***
 For Dr. S:
-Funding for continuing students: https://it-lf-ecmf2.ads.tamu.edu/Forms/FundingActionRequestForm
-Funding for new hires: https://it-lf-ecmf2.ads.tamu.edu/Forms/FundingActionRequestForm_ForNewHire
+1. Funding for continuing students: https://it-lf-ecmf2.ads.tamu.edu/Forms/FundingActionRequestForm
+1. Funding for new hires: https://it-lf-ecmf2.ads.tamu.edu/Forms/FundingActionRequestForm_ForNewHire
