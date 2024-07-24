@@ -1,6 +1,7 @@
 ## Temperature Stages
 
 We use a variety of temperature stages for microscopy and electrical characterization.  These include:
+
 **Linkam LTS 120**  Sample temperature can be controlled from 0.1°C to 30°C/min in the range of -25°C to 120°C. Thermoelectric stage with pumped chilled water.  Transmission window and large window for reflection mode.  40mm x 40mm element to control the temperature of your sample.  Gas ports for vacuum or inert environment.  Currently used with the Olympus optical microscope in DLH.
 ![image](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/assets/43180356/0bddc61c-4022-4cbd-bbcf-b3c2f952ca76)
 
