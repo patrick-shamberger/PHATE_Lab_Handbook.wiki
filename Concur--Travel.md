@@ -1,5 +1,7 @@
 Policy Guides:
+
 **TEES travel policy (2024):** https://tees.tamu.edu/fiscal/_files/_documents/TEES-Travel-Policy.pdf
+**Federal travel policy (2024):** https://tees.tamu.edu/fiscal/_files/_documents/TEES-Federal-travel-policy.pdf
 
 # 1. Conference Travel
 
