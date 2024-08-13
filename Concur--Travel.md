@@ -1,3 +1,6 @@
+Policy Guides:
+**TEES travel policy (2024):** https://tees.tamu.edu/fiscal/_files/_documents/TEES-Travel-Policy.pdf
+
 # 1. Conference Travel
 
 • Conference travel is a privilege, wherein we represent the ourselves,the group, and the University. The expectation is group memebers attend the interested talks, interact with researchers from other groups and learn. It's not a holiday!however, more often than not there will be time to enjoy the loaction.
