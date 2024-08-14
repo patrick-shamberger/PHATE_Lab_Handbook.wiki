@@ -57,7 +57,9 @@ csomodi@tamu.edu
 
 ### Please see papers listed below for Setaram Writeup examples
 
-C. B. Somodi, K. McCormick, D. P. Tabor, E. B. Pentzer, and P. J. Shamberger, "Kinetics of the plastic crystal transition in neopentyl glycol", Journal of Applied Physics, vol 135, no. 14, 2024, doi:10.1063/5.0192791
+C. B. Somodi, K. McCormick, D. P. Tabor, E. B. Pentzer, and P. J. Shamberger, "Kinetics of the plastic crystal transition in neopentyl glycol", Journal of Applied Physics, vol 135, no. 14, 2024, doi: 10.1063/5.0192791
+
+S. Ahmed, D. Ibbotson, C. B. Somodi, and P. J. Shamberger, "Zinc nitrate hexahydrate pseudobinary eutectics for near-room-temperature thermal energy storage", ACS Applied Energy Materials, vol. 2, no. 3, 2023, doi: 10.1021/acsaenm.3c00444 
 
 ***
 ## Simultaneous differential thermal analysis and thermal gravimetry (TA Q600)
