@@ -14,6 +14,7 @@ System Specifications
 * Amperage: 750 mA maximum
 * Power supply type: External wall adapter, country and power source specific
 * Power supply output rating: 12V DC, 1000 mA regulated
+* Stage temp: 100 C, 0.1 C increments
 * Dimensions: 8 3/4” x 5 3/4” x 4 1/2” (L x W x H) (22.86 cm x 14.605 cm x 11.43 cm)
 * Maximum speed: 3.7742 cm/min
 * Minimum speed: 0.004205 cm/hr
