@@ -42,6 +42,7 @@
       <li>[[Electrical Properties Measurements]]</li>
       <li>[[Magnetometry]]</li>
       <li>[[Temperature Stages]]</li>
+      <li>[[Contact angle measurement]]</li>
     </ul>
   </li>
 </ul>
