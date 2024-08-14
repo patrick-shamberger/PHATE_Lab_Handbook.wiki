@@ -55,7 +55,9 @@ Chase Somodi
 
 csomodi@tamu.edu
 
-[Write Up To Be Included Later]
+### Please see papers listed below for Setaram Writeup examples
+
+C. B. Somodi, K. McCormick, D. P. Tabor, E. B. Pentzer, and P. J. Shamberger, "Kinetics of the plastic crystal transition in neopentyl glycol", Journal of Applied Physics, vol 135, no. 14, 2024, doi:10.1063/5.0192791
 
 ***
 ## Simultaneous differential thermal analysis and thermal gravimetry (TA Q600)
