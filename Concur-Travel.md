@@ -18,16 +18,19 @@ Policy Guides:
 # 2. Travel to conference
 
 ## Domestic Travel
-• First time, travelers are to request their travel cards from MSEN-business office. This card will remain with you for your duration of stay with the group.  Follow the guidance here: 
+• First time, travelers are to request their travel cards from MSEN-business office. This card will remain with you for your duration of stay with the group. Expect to wait 4-6 weeks for card to arrive. Follow the guidance here: 
 [Travel Card Instructions.pdf](https://github.com/user-attachments/files/16607182/Travel.Card.Instructions.pdf)
 
-• Book your tickets and hotels early, the prices go up fast as when conference date approaches.
+• Before traveling, add travel request on Concur and get the approval from the msen-business office. Concur can be accessed from [SSO](https://sso.tamus.edu/). Estimate costs of travel prior to booking tickets and hotels. 
 
-• Before traveling, add travel request on concur and get the approval from the msen-business office.
+• Book your tickets and hotels early, the prices go up fast as when conference date approaches. Use "local" for funding source
 
-• After return submit the travel expense report and attach the approved travel request with the report.
+• After return, submit the travel expense report and attach the approved travel request with the report. Attach all travel related receipts to the report. 
 
-• Submit, the report with in 30 days of your return from the conference.
+• Submit the report with in 30 days of your return from the conference.
+
+• For any questions using Concur and creating a travel request, email [Isabel Cantu](mailto:icantu@tamu.edu). 
+
 
 ## International Travel
 • International travels have the same requirement as domestic, however, the approval takes longer. So plan ahead.
