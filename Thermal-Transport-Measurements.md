@@ -1,4 +1,4 @@
-## STA 449 F3 Jupiter 
+## STA 449 F3 Jupiter & QMS 403 Quadro Aeolos
 
 The simultaneous thermal analyzer NETZSCH STA 449 F3 Jupiter® allows the measurement of mass changes and thermal effects between 40°C and 1100°C.
 
@@ -13,9 +13,7 @@ The simultaneous thermal analyzer NETZSCH STA 449 F3 Jupiter® allows the measur
 * Sample Type: Ceramic, Glass, Metals, Melts / Liquids, Powders, Fibers and Multi-Layer Materials
 * Sample Volume: TGA - up to 10 ml, DSC - up to 85 ul
 * Evolved Gas Analysis: QMS (via capillary coupling)
-![STA & QMS](https://github.com/user-attachments/assets/5d751a10-1776-4fc7-9733-fefd46cd17d0)
 
-### QMS 403 Quadro Aeolos
 The Aëolos QUADRO quadrupole mass spectrometer is a compact mass spectrometer with a heated capillary inlet system for routine analysis of gases and, in
 particular, volatile decomposition products of thermal analysis.
 
@@ -32,6 +30,7 @@ in the μg-range)
 range and improved sensitivity in the low mass range (e.g., H2, He)
 • SEM with discrete dynodes and integrated Faraday cup for high dynamic range and long
 lifetime
+![STA & QMS](https://github.com/user-attachments/assets/a9087e15-4da9-4252-ab5b-20541e25f341)
 
 ***
 ## Netzsch Laser Flash Analyzer (LFA 427)
