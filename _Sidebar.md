@@ -44,6 +44,7 @@
       <li>[[Magnetometry]]</li>
       <li>[[Temperature Stages]]</li>
       <li>[[Contact angle measurement]]</li>
+<li>[[Optical Microscopy]]</li>
     </ul>
   </li>
 </ul>
