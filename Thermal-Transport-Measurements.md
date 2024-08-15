@@ -1,3 +1,20 @@
+## STA 449 F3 Jupiter 
+
+The simultaneous thermal analyzer NETZSCH STA 449 F3 Jupiter® allows the measurement of mass changes and thermal effects between 40°C and 1100°C.
+
+* Temperature range: 40 to 1650 °C
+* Furnace Types: Rh, SiC
+* Atmospheres:  vacuum, inert (N2, He, Ar), static, dynamic
+* Crucile Types: Al2O3, Aluminum (coming soon!), PtRh10 w/ option for Al2O3 liner
+* Heating rate: 0.001 to 50 K/min
+* Sensor Thermocouple: Type S
+* Sensor Types: TGA, TGA-DTA, TGA-DSC (Cp)
+* Balance Resolution: 0.1 ug (over entire weighing range)
+* Sample Type: Ceramic, Glass, Metals, Melts / Liquids, Powders, Fibers and Multi-Layer Materials
+* Sample Volume: TGA - up to 10 ml, DSC - up to 85 ul
+* Evolved Gas Analysis: QMS (via capillary coupling)
+
+***
 ## Netzsch Laser Flash Analyzer (LFA 427)
 
 The Netzsch LFA 427 is used to measure the thermal diffusivity and contact resistance of solid and liquid materials through use of the laser flash method. The measured thermal diffusivity with the specific heat and density of the tested material are used to calculate the thermal conductivity. 
