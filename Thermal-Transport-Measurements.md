@@ -13,7 +13,7 @@ The simultaneous thermal analyzer NETZSCH STA 449 F3 Jupiter® allows the measur
 * Sample Type: Ceramic, Glass, Metals, Melts / Liquids, Powders, Fibers and Multi-Layer Materials
 * Sample Volume: TGA - up to 10 ml, DSC - up to 85 ul
 * Evolved Gas Analysis: QMS (via capillary coupling)
-
+![](https://photos.fife.usercontent.google.com/pw/AP1GczOfovNnBPruZEmtFotSXwWRt2-jICfm67Oh0wpzRCXmUSjNL3RRbVR8hg=w1225-h919-s-no-gm?authuser=1)
 ***
 ## Netzsch Laser Flash Analyzer (LFA 427)
 
