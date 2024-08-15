@@ -15,6 +15,24 @@ The simultaneous thermal analyzer NETZSCH STA 449 F3 Jupiter® allows the measur
 * Evolved Gas Analysis: QMS (via capillary coupling)
 ![STA & QMS](https://github.com/user-attachments/assets/5d751a10-1776-4fc7-9733-fefd46cd17d0)
 
+### QMS 403 Quadro Aeolos
+The Aëolos QUADRO quadrupole mass spectrometer is a compact mass spectrometer with a heated capillary inlet system for routine analysis of gases and, in
+particular, volatile decomposition products of thermal analysis.
+
+The system possesses the following features:
+• Single-step pressure reduction
+• Minimization of cold spots on the entire path of the gases due to an even temperature of
+maximum 300 °C
+• Heated chamber for easy handling and precise adjustment of the quartz glass capillary inlet
+to the QMS
+• Very robust and service-friendly while still maintaining high sensitivity (detectable mass loss
+in the μg-range)
+• TGA-MS measurements under humid atmospheres possible
+• Hyperbolic quadrupole system with pre-filter for improved transmission in the high mass
+range and improved sensitivity in the low mass range (e.g., H2, He)
+• SEM with discrete dynodes and integrated Faraday cup for high dynamic range and long
+lifetime
+
 ***
 ## Netzsch Laser Flash Analyzer (LFA 427)
 
