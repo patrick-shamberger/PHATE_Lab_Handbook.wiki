@@ -4,7 +4,7 @@ The simultaneous thermal analyzer NETZSCH STA 449 F3 Jupiter® allows the measur
 
 * Temperature range: 40 to 1650 °C
 * Furnace Types: Rh, SiC
-* Atmospheres:  vacuum, inert (N2, He, Ar), static, dynamic
+* Atmospheres:  vacuum, inert (N2, He, Ar), static, dynamic, oxidizing, reducing
 * Crucile Types: Al2O3, Aluminum (coming soon!), PtRh10 w/ option for Al2O3 liner
 * Heating rate: 0.001 to 50 K/min
 * Sensor Thermocouple: Type S
@@ -13,7 +13,8 @@ The simultaneous thermal analyzer NETZSCH STA 449 F3 Jupiter® allows the measur
 * Sample Type: Ceramic, Glass, Metals, Melts / Liquids, Powders, Fibers and Multi-Layer Materials
 * Sample Volume: TGA - up to 10 ml, DSC - up to 85 ul
 * Evolved Gas Analysis: QMS (via capillary coupling)
-![](https://photos.fife.usercontent.google.com/pw/AP1GczOfovNnBPruZEmtFotSXwWRt2-jICfm67Oh0wpzRCXmUSjNL3RRbVR8hg=w1225-h919-s-no-gm?authuser=1)
+![STA & QMS](https://github.com/user-attachments/assets/5d751a10-1776-4fc7-9733-fefd46cd17d0)
+
 ***
 ## Netzsch Laser Flash Analyzer (LFA 427)
 
