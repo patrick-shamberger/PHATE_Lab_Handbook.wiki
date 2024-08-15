@@ -26,7 +26,7 @@
       <li>[[IT Resources & Facilities]]</li>
       <li>[[Annual Reviews]]</li>
       <li>[[Event and Space Management]]</li>
-      <li>[[Concur- Travel]]</li>
+      <li>[[Concur Travel]]</li>
     </ul>
   </li>
   <li>PUBLICATIONS
