@@ -9,6 +9,7 @@
     <ul>
       <li>[[Research Group Culture]]</li>
       <li>[[Roles & Expectations]]</li>
+      <li>[[Prelim Exam]]</li>
 <li>[[Subgroup Meetings]]</li>
     </ul>
   </li>
