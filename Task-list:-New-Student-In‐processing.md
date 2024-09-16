@@ -31,7 +31,7 @@ For RDMC/EIC (main campus):
 [Hazard-Communication-Training-Record_2023.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12717274/Hazard-Communication-Training-Record_2023.pdf)
 
 1. Complete site-specific training (current POCs for EIC 105: Chase Somodi, Lucas Oelkers, Sarah McQuaid; current POCs for RDMC 426: Sophia Ahmed, Denali Ibbotson, Derian Morphew) form: 
-[Work Areaa Specfic Training.pdf](https://github.com/user-attachments/files/16982088/Work.Areaa.Specfic.Training.pdf)
+[Work Area Specfic Training.pdf](https://github.com/user-attachments/files/16982088/Work.Areaa.Specfic.Training.pdf)
 
 1. Complete access request form: 
 [MSEN_Office_Lab_Access_Form_2023.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12384127/MSEN_Office_Lab_Access_Form_2023.pdf)
