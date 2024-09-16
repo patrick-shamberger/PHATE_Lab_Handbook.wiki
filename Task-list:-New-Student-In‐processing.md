@@ -18,11 +18,6 @@ All students are required to complete the following (to access EIC 105, DLH labs
 1. Hazard Communication Training (Online) – Train Traq Course #11020
 1. Working Safely with Cryogenics – Train Traq Course #211228
 
-Students who are utilizing space in the DLH main lab additionally need to complete:
-1. General Radiation Safety Training (contact D. Perez for current details)
-1. Shop and Tool Safety – Train Traq Course #2113364
-1. Research Lab, Shop and Chemical Safety – Train Traq Course #1211011 
- 
 Access for employees:
   * SSO/TrainTraq
 
@@ -35,9 +30,8 @@ For RDMC/EIC (main campus):
 1. Complete TrainTraq Safety Training (See above)
 [Hazard-Communication-Training-Record_2023.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12717274/Hazard-Communication-Training-Record_2023.pdf)
 
-1. Complete site-specific training (current POCs for EIC 105: Fatima Jardali, Sourav Chakravarty, Carlos Lago) form: 
+1. Complete site-specific training (current POCs for EIC 105: Chase Somodi, Lucas Oelkers, Sarah McQuaid; current POCs for RDMC 426: Sophia Ahmed, Denali Ibbotson, Derian Morphew) form: 
 [Work Areaa Specfic Training.pdf](https://github.com/user-attachments/files/16982088/Work.Areaa.Specfic.Training.pdf)
-
 
 1. Complete access request form: 
 [MSEN_Office_Lab_Access_Form_2023.pdf](https://github.com/patrick-shamberger/PHATE_Lab_Handbook/files/12384127/MSEN_Office_Lab_Access_Form_2023.pdf)
