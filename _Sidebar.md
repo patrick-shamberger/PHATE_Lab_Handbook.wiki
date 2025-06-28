@@ -28,6 +28,7 @@
       <li>[[Annual Reviews]]</li>
       <li>[[Event and Space Management]]</li>
       <li>[[Concur Travel]]</li>
+      <li>[[Checkout Process]]</li>
     </ul>
   </li>
   <li>PUBLICATIONS
