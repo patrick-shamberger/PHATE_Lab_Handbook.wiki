@@ -41,9 +41,11 @@ Additionally, a copy of any paper authored or co-authored by the team that menti
 ### Fellowships:
 NRT Fellowship: "This material is based upon work supported by the National Science Foundation under Grant No. DGE-2345874."
 
-### TAMU Facilities:
+### TAMU / other shared Facilities:
 "The authors acknowledge the SEM images were collected in the Texas A&M University Materials Characterization Core Facility (RRID:SCR_022202)."
 
 "The X-ray diffractometers and crystallographic computing systems in the X-ray Diffraction Laboratory at the Department of Chemistry, Texas A&M University, were purchased with funds provided by the National Science Foundation (CHE-9807975, CHE-0079822, and CHE-0215838)."
+
+"Portions of this research were conducted with the advanced computing resources provided by Texas A&M High Performance Research Computing."  TAMU HPRC.  see details here: https://hprc.tamu.edu/research/citations.html
 
 "This work was performed, in part, at the Center for Integrated Nanotechnologies, an Office of Science User Facility operated for the U.S. Department of Energy (DOE) Office of Science by Los Alamos National Laboratory (Contract 89233218CNA000001) and Sandia National Laboratories (Contract DE-NA-0003525)."  This statement is for external CINT users. For more info, see: https://cint.lanl.gov/publications/acknowledging-cint.shtml
