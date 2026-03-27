@@ -34,6 +34,7 @@ Additionally, a copy of any presentation given or paper authored or co-authored 
 "This material is based upon work supported by the U.S. Department of Energy’s Office of Energy Efficiency and Renewable Energy (EERE) under the Buildings and Technologies Office BENEFIT Award Number DE-EE0009155." (2019 DOE BENEFIT Award)
 
 "... Award Number DE-EE0010905." (2025 DOE BENEFIT Award - UW Madison Lead)
+
 "... Award Number DE-EE0010915." (2019 DOE BENEFIT Award - Copeland Lead)
 
 Additionally, a copy of any paper authored or co-authored by the team that mentions ESI research shall be submitted to OSTI as soon as practicable (unless the journal is open source).  Submit final version, but not the journal-formatted version.
