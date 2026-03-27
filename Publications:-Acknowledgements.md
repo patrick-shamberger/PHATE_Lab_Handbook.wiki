@@ -38,6 +38,9 @@ Additionally, a copy of any presentation given or paper authored or co-authored 
 
 Additionally, a copy of any paper authored or co-authored by the team that mentions ESI research shall be submitted to OSTI as soon as practicable (unless the journal is open source).  Submit final version, but not the journal-formatted version.
 
+### Fellowships:
+NRT Fellowship: "This material is based upon work supported by the National Science Foundation under Grant No. DGE-2345874."
+
 ### TAMU Facilities:
 "The authors acknowledge the SEM images were collected in the Texas A&M University Materials Characterization Core Facility (RRID:SCR_022202)."
 
