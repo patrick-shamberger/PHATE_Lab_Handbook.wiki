@@ -41,6 +41,7 @@ Additionally, a copy of any paper authored or co-authored by the team that menti
 
 ### Fellowships:
 NRT Fellowship: "This material is based upon work supported by the National Science Foundation under Grant No. DGE-2345874."
+or... "G.S. acknowledges a graduate fellowship from the National Science Foundation under Award No. 2345874. Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation."
 
 NGMM Microelectronics Packaging Fellowship: "The authors acknowledge support from the NGMM Microelectronics Packaging Fellowship through Award No. UTAUS-SUB00001935."
 
