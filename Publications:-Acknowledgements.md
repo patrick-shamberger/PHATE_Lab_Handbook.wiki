@@ -12,6 +12,9 @@ Also, it is common to acknowledge support for student fellowships separately (i.
 
 note: We generally need to get the acknowledgement statements for EFRC publications approved by our DOE collaborators.  They can get complicated.
 
+### TAMU ADM:
+"This (material, project, data, publication, presentation, article, etc.) is based upon work supported by the Texas A&M University Division of Research Advancing Discovery to Market (ADM) funding program"
+
 ### NASA ESI:
 "This work was supported by an Early Stage Innovations grant from NASA’s Space Technology Research Grants Program under NASA grant 80NSSC24K0281"
 
