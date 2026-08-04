@@ -8,7 +8,6 @@ Actual page: https://tamucs.sharepoint.com/sites/MSENBusinessIntranet
 
 Fill out form with information below. 
 
-
 For purchase orders we like to have the following things:
 * All orders need to be sent to [msen-ap@tamu.edu](mailto:msen-ap@tamu.edu) 
 * Item you are wanting to purchase
