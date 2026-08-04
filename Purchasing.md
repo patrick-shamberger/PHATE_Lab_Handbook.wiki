@@ -1,3 +1,14 @@
+New method for purchasing (though old method still works as of 08/04/2026):
+System is on intranet. 
+
+Request access: https://engineering.tamu.edu/materials/contact.html
+bottom of webpage. 
+
+Actual page: https://tamucs.sharepoint.com/sites/MSENBusinessIntranet
+
+Fill out form with information below. 
+
+
 For purchase orders we like to have the following things:
 * All orders need to be sent to [msen-ap@tamu.edu](mailto:msen-ap@tamu.edu) 
 * Item you are wanting to purchase
