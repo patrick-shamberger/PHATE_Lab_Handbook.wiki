@@ -31,6 +31,11 @@
       <li>[[Checkout Process]]</li>
     </ul>
   </li>
+  <li>GRADUATION TIMELINES
+    <ul>
+      <li>[[Fall 2026]]</li>
+    </ul>
+  </li>
   <li>PUBLICATIONS
     <ul>
       <li>[[Publications: Figures & Tables]]</li>
