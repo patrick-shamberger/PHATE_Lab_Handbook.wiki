@@ -34,6 +34,8 @@
   <li>GRADUATION TIMELINES
     <ul>
       <li>[[Fall 2026]]</li>
+      <li>[[Spring 2026]]</li>
+      <li>[[Fall 2025]]</li>
     </ul>
   </li>
   <li>PUBLICATIONS
